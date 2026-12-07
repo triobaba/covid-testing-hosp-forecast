@@ -1,0 +1,224 @@
+{
+ "provinces": [
+  "ON",
+  "QC",
+  "AB",
+  "BC"
+ ],
+ "window": [
+  "2020-07-06",
+  "2023-06-26"
+ ],
+ "first": {
+  "ON": "2021-12-31",
+  "QC": "2022-01-04",
+  "AB": "2021-12-23",
+  "BC": "2021-12-28"
+ },
+ "last": {
+  "ON": "2021-12-31",
+  "QC": "2022-01-04",
+  "AB": "2022-01-10",
+  "BC": "2022-01-25"
+ },
+ "fit_window_weeks": 12,
+ "environment": {
+  "hosp_forecast": "0.1.0",
+  "python": "3.15.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2"
+ },
+ "descriptive": {
+  "ON": {
+   "weeks": 156,
+   "transition_weeks": 1,
+   "occ_per_1000_cases_pre_median": 74.2630138911092,
+   "occ_per_1000_cases_post_median": 172.0786465348839,
+   "corr_casegrowth_occgrowth_h1_pre": 0.8653935290198406,
+   "corr_casegrowth_occgrowth_h1_post": 0.7207421147581148,
+   "corr_casegrowth_occgrowth_h2_pre": 0.9081978067469937,
+   "corr_casegrowth_occgrowth_h2_post": 0.7818481609378285,
+   "corr_casegrowth_occgrowth_h3_pre": 0.8808933920211678,
+   "corr_casegrowth_occgrowth_h3_post": 0.7756847802332726
+  },
+  "QC": {
+   "weeks": 156,
+   "transition_weeks": 1,
+   "occ_per_1000_cases_pre_median": 78.93952250991904,
+   "occ_per_1000_cases_post_median": 309.58507210966724,
+   "corr_casegrowth_occgrowth_h1_pre": 0.7693891479946533,
+   "corr_casegrowth_occgrowth_h1_post": 0.6092643662627587,
+   "corr_casegrowth_occgrowth_h2_pre": 0.8242057285117761,
+   "corr_casegrowth_occgrowth_h2_post": 0.7435800760902951,
+   "corr_casegrowth_occgrowth_h3_pre": 0.8464211241810169,
+   "corr_casegrowth_occgrowth_h3_post": 0.8031247110995743
+  },
+  "AB": {
+   "weeks": 156,
+   "transition_weeks": 3,
+   "occ_per_1000_cases_pre_median": 92.03562021823655,
+   "occ_per_1000_cases_post_median": 347.7306002928258,
+   "corr_casegrowth_occgrowth_h1_pre": 0.7085521749467557,
+   "corr_casegrowth_occgrowth_h1_post": 0.3526436257122004,
+   "corr_casegrowth_occgrowth_h2_pre": 0.7633572351324196,
+   "corr_casegrowth_occgrowth_h2_post": 0.5946026295872961,
+   "corr_casegrowth_occgrowth_h3_pre": 0.8075389347964788,
+   "corr_casegrowth_occgrowth_h3_post": 0.6739972199618134
+  },
+  "BC": {
+   "weeks": 156,
+   "transition_weeks": 5,
+   "occ_per_1000_cases_pre_median": 74.27889318934652,
+   "occ_per_1000_cases_post_median": 513.9834682113169,
+   "corr_casegrowth_occgrowth_h1_pre": 0.3665751726684954,
+   "corr_casegrowth_occgrowth_h1_post": 0.716875719052825,
+   "corr_casegrowth_occgrowth_h2_pre": 0.553595958197117,
+   "corr_casegrowth_occgrowth_h2_post": 0.7455564489694485,
+   "corr_casegrowth_occgrowth_h3_pre": 0.7048695281197394,
+   "corr_casegrowth_occgrowth_h3_post": 0.7258882794618885
+  }
+ },
+ "summary": {
+  "post|h1|occupancy_only": {
+   "median": 5.39,
+   "mean": 7.74,
+   "count": 302.0
+  },
+  "post|h1|persistence": {
+   "median": 7.61,
+   "mean": 9.61,
+   "count": 302.0
+  },
+  "post|h1|with_cases": {
+   "median": 3.65,
+   "mean": 5.5,
+   "count": 302.0
+  },
+  "post|h2|occupancy_only": {
+   "median": 13.06,
+   "mean": 20.55,
+   "count": 298.0
+  },
+  "post|h2|persistence": {
+   "median": 13.37,
+   "mean": 18.49,
+   "count": 298.0
+  },
+  "post|h2|with_cases": {
+   "median": 8.34,
+   "mean": 11.6,
+   "count": 298.0
+  },
+  "post|h3|occupancy_only": {
+   "median": 18.59,
+   "mean": 43.47,
+   "count": 294.0
+  },
+  "post|h3|persistence": {
+   "median": 19.44,
+   "mean": 26.76,
+   "count": 294.0
+  },
+  "post|h3|with_cases": {
+   "median": 12.73,
+   "mean": 18.11,
+   "count": 294.0
+  },
+  "pre|h1|occupancy_only": {
+   "median": 7.74,
+   "mean": 9.62,
+   "count": 252.0
+  },
+  "pre|h1|persistence": {
+   "median": 12.96,
+   "mean": 14.99,
+   "count": 252.0
+  },
+  "pre|h1|with_cases": {
+   "median": 5.03,
+   "mean": 7.16,
+   "count": 252.0
+  },
+  "pre|h2|occupancy_only": {
+   "median": 22.14,
+   "mean": 28.4,
+   "count": 248.0
+  },
+  "pre|h2|persistence": {
+   "median": 25.49,
+   "mean": 29.44,
+   "count": 248.0
+  },
+  "pre|h2|with_cases": {
+   "median": 12.53,
+   "mean": 17.25,
+   "count": 248.0
+  },
+  "pre|h3|occupancy_only": {
+   "median": 38.91,
+   "mean": 57.99,
+   "count": 244.0
+  },
+  "pre|h3|persistence": {
+   "median": 36.98,
+   "mean": 43.7,
+   "count": 244.0
+  },
+  "pre|h3|with_cases": {
+   "median": 24.38,
+   "mean": 32.24,
+   "count": 244.0
+  }
+ },
+ "with_cases_minus_occupancy_only": {
+  "post_h1": {
+   "mean_diff_pctpts": -2.24,
+   "ci95": [
+    -3.42,
+    -0.78
+   ],
+   "n": 302
+  },
+  "post_h2": {
+   "mean_diff_pctpts": -8.95,
+   "ci95": [
+    -14.41,
+    -1.88
+   ],
+   "n": 298
+  },
+  "post_h3": {
+   "mean_diff_pctpts": -25.36,
+   "ci95": [
+    -44.33,
+    -2.78
+   ],
+   "n": 294
+  },
+  "pre_h1": {
+   "mean_diff_pctpts": -2.46,
+   "ci95": [
+    -3.59,
+    -1.2
+   ],
+   "n": 252
+  },
+  "pre_h2": {
+   "mean_diff_pctpts": -11.15,
+   "ci95": [
+    -17.06,
+    -5.96
+   ],
+   "n": 248
+  },
+  "pre_h3": {
+   "mean_diff_pctpts": -25.75,
+   "ci95": [
+    -44.38,
+    -13.94
+   ],
+   "n": 244
+  }
+ }
+}

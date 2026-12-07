@@ -1,0 +1,78 @@
+{
+ "median_ape": {
+  "post|h1": {
+   "growth_frozen": 3.5,
+   "level_frozen": 71.3,
+   "persistence": 7.6
+  },
+  "post|h2": {
+   "growth_frozen": 7.3,
+   "level_frozen": 69.7,
+   "persistence": 13.4
+  },
+  "post|h3": {
+   "growth_frozen": 12.2,
+   "level_frozen": 68.7,
+   "persistence": 19.4
+  },
+  "pre_insample|h1": {
+   "growth_frozen": 4.7,
+   "level_frozen": 26.6,
+   "persistence": 13.4
+  },
+  "pre_insample|h2": {
+   "growth_frozen": 10.9,
+   "level_frozen": 20.3,
+   "persistence": 25.8
+  },
+  "pre_insample|h3": {
+   "growth_frozen": 15.1,
+   "level_frozen": 20.6,
+   "persistence": 37.2
+  }
+ },
+ "post_h2_by_province": {
+  "AB": {
+   "growth_frozen": 6.5,
+   "level_frozen": 68.3,
+   "persistence": 11.5
+  },
+  "BC": {
+   "growth_frozen": 9.1,
+   "level_frozen": 85.0,
+   "persistence": 13.0
+  },
+  "ON": {
+   "growth_frozen": 9.7,
+   "level_frozen": 56.4,
+   "persistence": 19.3
+  },
+  "QC": {
+   "growth_frozen": 5.9,
+   "level_frozen": 74.6,
+   "persistence": 12.8
+  }
+ },
+ "level_model_post_median_forecast_to_actual": {
+  "ON": {
+   "h1": 0.3837302305494815,
+   "h2": 0.43604816343805664,
+   "h3": 0.41586117246031856
+  },
+  "QC": {
+   "h1": 0.23759665127410307,
+   "h2": 0.25366438656057566,
+   "h3": 0.267303066298627
+  },
+  "AB": {
+   "h1": 0.33352000734969683,
+   "h2": 0.3238877731298152,
+   "h3": 0.3415384843441778
+  },
+  "BC": {
+   "h1": 0.1512130115330899,
+   "h2": 0.15023331011263139,
+   "h3": 0.1735771143774166
+  }
+ }
+}
